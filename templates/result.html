@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h1>Predicted Salary</h1>
+
+    <p><strong>Input Data:</strong></p>
+    <ul>
+        <li>Age: {{ data.Age }}</li>
+        <li>Gender: {{ data.Gender }}</li>
+        <li>Education: {{ data["Education Level"] }}</li>
+        <li>Job: {{ data["Job Title"] }}</li>
+        <li>Experience: {{ data["Years of Experience"] }}</li>
+    </ul>
+
+    <h2>Estimated Salary: ${{ prediction }}</h2>
+
+    <a href="/">Go Back</a>
+</body>
+</html>
